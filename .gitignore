@@ -1,0 +1,28 @@
+# Mots de passe et configurations locales
+*.env
+config_local.py
+credentials.json
+
+# Fichiers Python temporaires
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Fichiers Excel temporaires
+~$*.xlsx
+~$*.xls
+~$*.csv
+
+# Fichiers trop lourds pour GitHub (> 100 MB)
+*.bak
+*.mdf
+*.ldf
+
+# Dossier Data Lake local (ne pas versionner les données)
+DataLake/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
