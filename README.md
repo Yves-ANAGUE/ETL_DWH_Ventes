@@ -84,4 +84,4 @@ Reconnecter à localhost/DWH_Ventes si nécessaire
 - Dashboard interactif : CA, marge, Top 10 clients, évolution 2014-2017
 
 ## Auteur
-[YVES ANAGUE] — [https://www.linkedin.com/in/yves-san-nong-anague-5434a738a/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B7%2BGciAcBQPCY%2F4412kIpxA%3D%3D] — [yvesanague06@gmail.com]
+[YVES ANAGUE] — [https://www.linkedin.com/in/yves-san-nong-anague-5434a738a] — [yvesanague06@gmail.com]
